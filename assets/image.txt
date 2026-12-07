@@ -1,0 +1,15 @@
+Name:      ghcr.io/rakija7/penguins-etl:0.1.0
+MediaType: application/vnd.oci.image.index.v1+json
+Digest:    sha256:842d3908ff1ca1876abcdeac6171a019fb0f8b74af5a969e2e3d524262f78bf0
+           
+Manifests: 
+  Name:        ghcr.io/rakija7/penguins-etl:0.1.0@sha256:3f17dfd44873fb08d1961840ece9b244ebb389ae0b2b806842c9a970c24d35b6
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/amd64
+               
+  Name:        ghcr.io/rakija7/penguins-etl:0.1.0@sha256:a1b10bcc8b3aa0ee3e50217a6da2406a4b4628a5b11ec354fd8519ddcfbe5fd8
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations: 
+    vnd.docker.reference.digest: sha256:3f17dfd44873fb08d1961840ece9b244ebb389ae0b2b806842c9a970c24d35b6
+    vnd.docker.reference.type:   attestation-manifest
