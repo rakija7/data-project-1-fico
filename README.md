@@ -33,7 +33,7 @@ docker run --rm \
 docker run --rm penguins-etl python tests/test_pipeline.py
 ```
 
-The run prints `Read 16, rejected 2, wrote 3 rows to output/penguin_summary.csv`, and the tests end with `All checks passed`.
+The run prints `Read 16, rejected 2, wrote 3 rows to output/penguin_summary.csv`, and the tests end with `All checks passed`, and there will be some elapsed time that varies.
 
 ## Output
 

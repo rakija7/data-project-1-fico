@@ -2,6 +2,7 @@ import pandas as pd
 import numpy as np
 import sys
 from pathlib import Path
+import time
 
 REQUIRED = ["species", "island", "body_mass_g"]
 
@@ -36,11 +37,13 @@ def load(summary, out_path):
 
 def run(in_path="data/penguins_sample.csv", out_path="output/penguin_summary.csv"):
 	'''Run the ETL pipeline'''
+	start = time.perf_counter()
 	df = extract(in_path)
 	valid, rejected = clean_rows(df)
 	summary = summarize(valid)
 	load(summary, out_path)
-	print(f"Read {len(df)}, rejected {rejected}, "f"wrote {len(summary)} rows to {out_path}")
+	elapsed = time.perf_counter()-start
+	print(f"Read {len(df)}, rejected {rejected}, wrote {len(summary)} rows " f"to {out_path} in {elapsed:.3f}s")
 	
 if __name__ == "__main__":
 	run(*sys.argv[1:])
